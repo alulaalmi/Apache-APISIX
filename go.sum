@@ -1,0 +1,4 @@
+github.com/apache/apisix-go-plugin-sdk/pkg/api/api.go  h1:BLzV1..
+github.com/urfave/cli/v2 v2.6.0 h1:5rwDC..
+k8s.io/client-go v0.25.2 h1:u..
+k8s.io/utils v0.0.0-20221026041651-6b20f21d6047 h1:o..
